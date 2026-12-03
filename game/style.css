@@ -1,0 +1,8 @@
+body { margin: 0; background: #0b0e1a; display: flex; justify-content: center; align-items: center; height: 100vh; font-family: "Trebuchet MS", Verdana, sans-serif; }
+#wrap { position: relative; width: 960px; height: 600px; }
+#game { display: block; border-radius: 10px; box-shadow: 0 12px 60px rgba(0,0,0,.7); }
+#hud { position: absolute; top: 10px; left: 12px; right: 12px; display: flex; justify-content: space-between; color: #fff; font-weight: bold; text-shadow: 0 2px 6px rgba(0,0,0,.8); font-size: 20px; pointer-events: none; }
+#speed { font-size: 30px; color: #ffe45e; }
+#minimap { position: absolute; right: 12px; bottom: 12px; background: rgba(5,8,20,.55); border-radius: 8px; }
+#banner { position: absolute; top: 38%; width: 100%; text-align: center; font-size: 54px; font-weight: 900; letter-spacing: 4px; color: #fff; text-shadow: 0 0 24px #ff5e8a, 0 4px 0 #1b2a6b; pointer-events: none; }
+#hint { position: absolute; bottom: 10px; left: 12px; color: #cfe3ff; font-size: 13px; text-shadow: 0 1px 4px rgba(0,0,0,.8); pointer-events: none; }
